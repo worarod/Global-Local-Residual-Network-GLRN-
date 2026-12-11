@@ -1,1 +1,1 @@
-# Global-Local-Residual-Network-GLRN-
+# Global-Local-Residual-Network-GLRN
