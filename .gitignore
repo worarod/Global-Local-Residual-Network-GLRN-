@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+notebooks/build_test/
+runs/
+glrn_data/
+*.pt
+# local paths and data (never commit)
+glrn_local_config.json
+.venv/
+glrn_csv*/
+glrn_runs/
+*.parquet
+*.csv.gz
+*.tif
+.ipynb_checkpoints/

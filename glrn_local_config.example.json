@@ -1,0 +1,13 @@
+{
+  "CSV_DIR": "D:/wildfire/glrn_csv_v2",
+  "OUT_DIR": "D:/wildfire/glrn_runs/exp7_s42",
+  "BATCH": 16,
+  "BASE_CH": 24,
+  "SEED": 42,
+  "USE_EMA": true,
+  "STATIC_FILE": "D:/wildfire/terrain_1km.parquet",
+  "MODULE_STATIC_FILE": "",
+  "DROP_FEATURE_GROUPS": ["rain/dryness"],
+  "ENSEMBLE_RUNS": ["D:/wildfire/glrn_runs/exp7_s42", "D:/wildfire/glrn_runs/exp7_s43", "D:/wildfire/glrn_runs/exp7_s44"],
+  "ENSEMBLE_OUT": "D:/wildfire/glrn_runs/exp7_ensemble"
+}
